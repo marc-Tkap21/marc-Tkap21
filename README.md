@@ -1,6 +1,6 @@
 Hi there 👋
 
-I'm Narc, a Tech enthusiast based in Houston.
+I'm Marc, a Tech enthusiast based in Houston.
 
 I am on this exciting learning journey.
 
